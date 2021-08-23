@@ -8,3 +8,7 @@ Hlavná časť programu je napísaná ako GUI pomocou pyqt5 tool v Pythone.
 Systém vie načítať fakty a pravidla so súboru. Teraz sú nachystané dve bazy znalosti: Rodinne vzťahy a mnou vytvorená Work.
 Systém môže ukázať vykonanie po jednému kroku alebo zbehnúť všetky možne akcie do konca. On zobrazí zoznam faktov, ktoré teraz sú aktuálne v systéme, zoznam všetkých pravidiel, akcii, ktoré budú vykonávané v nástupných krokoch a sú vypočítané z aktuálnych faktov a zoznam vypísaných sprav.
 Je možnosť pre používateľa pridať fakt v tom okamihu, v ktorom systém je teraz. Po pridaní faktu, všetky akcii budú vypočítané nanovo. Fakt, ktorý už je v systéme nebude pridaný do zoznamu.
+## Baza znalosti
+Pre napísaní pravidiel pre dodávanie a mazanie je doležíte dodržať poradie napísania. Pri nesprávnom poradí môže sa nastáť situácia, v ktorej dve alebo viac akcií sa vypĺňajú nekonečný počet raz, pretože systém nemôže dostať do pravidla, ktoré zastaví slučku.
+## Zhodnotenie
+Systém vie pracovať s bazami znalostí, ktoré sú uchovane v súboroch. On môže ukázať spracovanie jednotlivých akcií po každom kroku a konečný výsledok. Systém reprezentuje udalosti ako string, a preto môže spracovať bazy, ktoré nevyžadujú počítanie.
