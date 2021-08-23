@@ -1,3 +1,4 @@
+2020
 ## Algoritmus
 Na začiatku program prejde všetky existujúce fakty pre všetky pravidla a nájde pre každú ich podmienku fakty, ktoré majú vhodne znalosti, to znamená oni spĺňajú vzory podmienok. Ďalej on prejde každé pravidlo osobitne a vyberie z vhodných faktov, také dvojice alebo trojice, ktoré sú tvoria splnenú podmienku a zapíše výsledok, teda pridá akciu do zoznamu možno spustiteľných.
 Potom všetky akcie budú odfiltrovane: budú vymazane zo zoznamu tie, ktoré pridávajú fakt, ktorý už je alebo ruší fakt, ktorý tam nie je.
